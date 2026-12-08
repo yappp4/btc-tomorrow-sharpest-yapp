@@ -61,8 +61,6 @@ def main() -> None:
     with open(path, "w", encoding="utf-8", newline="\n") as fh:
         fh.write(call + "\n")
     os.chmod(path, 0o644)
-    # Keep the directory itself readable by the grader's collector user.
-    os.chmod(out_dir, 0o755)
     print(f"wrote {path} ({len(call)} chars)")
 
 
